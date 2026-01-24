@@ -42,6 +42,6 @@
 
 <h3 align="left">GitHub Stats</h3>
 <table border="0"> <tr> 
-    <td> <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hugofache&show_icons=true&locale=en&layout=compact&exclude_repo=CDD_LABs,CV" alt="Top Languages" /> </td> 
+    <td> <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hugofache&show_icons=true&locale=en&layout=compact" alt="Top Languages" /> </td> 
     <td> <img src="https://github-readme-stats.vercel.app/api?username=hugofache&show_icons=true&locale=en" alt="GitHub Stats" /> </td>
   </tr> </table>
