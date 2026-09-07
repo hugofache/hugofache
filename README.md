@@ -23,7 +23,7 @@
 <h3 align="left">Software & Frameworks:</h3>
 <p align="left">
   <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> 
-  <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://logo.svgcdn.com/logos/symfony.svg" alt="symfony" width="40" height="40"/> </a>
+  <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/symfony/symfony-icon.svg" alt="symfony" width="40" height="40"/> </a>
   <a href="https://supabase.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" alt="supabase" width="40" height="40"/> </a>
   <a href="https://vercel.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="40" height="40"/> </a>
   <a href="https://www.npmjs.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/npm/CB3837" alt="npm" width="40" height="40"/> </a>
@@ -36,12 +36,6 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
   <a href="https://www.wireguard.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/wireguard/wireguard-icon.svg" alt="wireguard" width="40" height="40"/> </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"> <img src="https://logo.svgcdn.com/logos/github-actions.svg" alt="gitHub actions" width="40" height="40"/> </a>
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-plain.svg" alt="gitHub actions" width="40" height="40"/> </a>
   <a href="https://docs.gitlab.com/ee/ci/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg" alt="gitLab ci/cd" width="40" height="40"/> </a>
 </p>
-
-<h3 align="left">GitHub Stats</h3>
-<table border="0"> <tr> 
-    <td> <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hugofache&show_icons=true&locale=en&layout=compact&v=1" alt="Top Languages" /> </td> 
-    <td> <img src="https://github-readme-stats.vercel.app/api?username=hugofache&show_icons=true&locale=en" alt="GitHub Stats" /> </td>
-  </tr> </table>
